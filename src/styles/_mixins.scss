@@ -1,0 +1,35 @@
+@use "fonts";
+@use "variables";
+@mixin button($w:201px, $bg: white, $textC:variables.$textColor){
+  box-sizing: border-box;
+  padding: 16px 24px;
+  font-family: KyivTypeSans, sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 100%;
+  text-transform: uppercase;
+  color: $textC;
+  border-radius: 999px;
+  outline: none;
+  border: 1px solid transparent;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+  width: $w;
+  background-image: $bg;
+  background-clip: border-box;
+  &.button-white {
+    background-image: none;
+    padding: 8px 8px 8px 12px;
+    font-family: GolosText, sans-serif;
+    font-size: 14px;
+    background-color: $bg;
+    border-color: $bg;
+  }
+  svg {
+    width: 24px;
+    height: 24px;
+  }
+
+}
